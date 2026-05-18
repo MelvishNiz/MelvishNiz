@@ -14,6 +14,7 @@ I'm a full-stack developer with 2+ years of experience building scalable and mai
 
 ## 🌐 My Projects
 - [GarudaPool](https://garudapool.com) – Nimiq staking pool
+- [CVBuilder](https://cv.buntu.my.id) - Curriculum Vitae Builder
 
 ## 📫 Let's Connect
 - 💌 Email: msyahrul801@gmail.com
