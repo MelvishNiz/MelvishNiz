@@ -13,7 +13,7 @@ I'm a full-stack developer with 2+ years of experience building scalable and mai
 - 🏨 Hotel Booking Engine – full system from frontend to backend with Laravel API + Nuxt
 
 ## 🌐 My Projects
-- [GarudaPool](https://garudapool.com) – Nimiq staking pool
+- [GarudaPool](https://garudapool.web.id) – Nimiq staking pool
 - [CVBuilder](https://cv.buntu.my.id) - Curriculum Vitae Builder
 
 ## 📫 Let's Connect
